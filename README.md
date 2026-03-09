@@ -87,7 +87,7 @@ https://missmathpati.github.io/
 
 ## 🌱 Leadership & Service
 - Founder and Chairperson, RAIT ACM Women Chapter  
-- Top 1000 Speaker, Super Speaker Season 2 (India)  
+- Top 1000 Speaker from  2,11,520 speakers, Super Speaker Season 2 (India)  
 - Smart India Hackathon (LawGPT)
 
 ---
