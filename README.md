@@ -1,238 +1,332 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:171422,50:6D28D9,100:C4B5FD&height=180&section=header&text=Akanksha%20Mathpati&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38" width="100%" alt="Akanksha Mathpati"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0D14,50:242039,100:0D0D14&height=65&section=header" width="100%" alt="Midnight header"/>
 
-# AI Engineer & Data Scientist
+<br/>
+
+<sub>H E L L O , &nbsp; W O R L D . &nbsp; I ' M</sub>
+
+# Akanksha Mathpati
+
+## AI Engineer & Data Scientist
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1500&color=A78BFA&center=true&vCenter=true&width=650&lines=Curiosity+meets+code.;Building+intelligent+AI+systems.;Engineering+reliable+LLM+applications.;Turning+data+into+meaningful+impact.;Always+learning.+Always+building." alt="Typing animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=600&size=30&duration=3000&pause=2000&color=9D83DF&center=true&vCenter=true&width=650&height=65&lines=Embark.+Empower.+Embrace.;Curiosity+meets+code.;Intelligence+meets+impact.;Always+learning.+Always+building." alt="Animated introduction"/>
 </a>
 
-**Incoming Data Scientist | University of Chicago Graduate | Gold Medalist**
+<br/>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-7653BD?style=for-the-badge&logo=vercel&logoColor=white)](https://missmathpati.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-242039?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akanksha-a-mathpati/)
+[![Email](https://img.shields.io/badge/Email-242039?style=for-the-badge&logo=gmail&logoColor=white)](mailto:akankshamathpati8@gmail.com)
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Explore_My_Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=white)](https://missmathpati.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-4338CA?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akanksha-a-mathpati/)
-[![Email](https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white)](mailto:akankshamathpati8@gmail.com)
+[About](#01--about-me) &nbsp;·&nbsp;
+[Expertise](#02--technical-expertise) &nbsp;·&nbsp;
+[Projects](#03--explore-my-work) &nbsp;·&nbsp;
+[Journey](#04--my-engineering-journey) &nbsp;·&nbsp;
+[Recognition](#05--recognition) &nbsp;·&nbsp;
+[Writing](#07--beyond-engineering) &nbsp;·&nbsp;
+[Activity](#08--recent-activity)
 
 <br/>
 
-[About](#about-me) •
-[Expertise](#technical-expertise) •
-[Projects](#explore-my-work) •
-[Journey](#my-engineering-journey) •
-[Recognition](#recognition) •
-[Writing](#beyond-engineering) •
-[Activity](#recent-activity)
+| 🎓 University of Chicago | 🥇 Gold Medalist | 🏆 Best in Show |
+|:---:|:---:|:---:|
+| **4.0 / 4.0 GPA** | **9.99 / 10 GPA** | **Capstone Showcase** |
+| Applied Data Science | University Rank 1 | HERE Technologies |
 
 </div>
 
 ---
 
-## About Me
+## 01 / About Me
 
-I'm an AI Engineer and Data Scientist passionate about building intelligent systems that are reliable, scalable, and meaningful.
+I'm Akanksha, an AI Engineer and Data Scientist passionate about building intelligent systems that are reliable, scalable, and meaningful.
 
-My experience spans enterprise generative AI, machine learning, multi-agent systems, retrieval-augmented generation, document intelligence, AI evaluation, and production-grade software development.
+My work brings together artificial intelligence, machine learning, data science, and software engineering. From enterprise generative AI platforms and multi-agent architectures to clinical document intelligence and predictive modeling, I enjoy translating complex problems into thoughtfully engineered solutions.
 
-I graduated from the University of Chicago with a Master's in Applied Data Science and a perfect 4.0 GPA, after completing my undergraduate degree in Computer Engineering as a Gold Medalist and University Rank 1.
+I hold a Master's in Applied Data Science from the University of Chicago, where I graduated with a 4.0 GPA and received the Best in Show Capstone Award. I completed my undergraduate degree in Computer Engineering as a Gold Medalist and University Rank 1.
 
-I enjoy working across the entire AI development lifecycle, from understanding complex problems and designing architectures to implementation, evaluation, deployment, and continuous improvement.
+My experience spans the entire AI development lifecycle, including architecture, implementation, experimentation, evaluation, deployment, and continuous improvement.
 
 <div align="center">
 
-| 🎓 UChicago | 🥇 Computer Engineering | 🏆 Capstone | 📄 Research |
-|:---:|:---:|:---:|:---:|
-| **4.0 / 4.0** | **9.99 / 10** | **Best in Show** | **IEEE Published** |
-| Master's GPA | Gold Medalist | HERE Technologies | Scopus Indexed |
+*Embark on challenges. Empower through knowledge. Embrace possibilities.*
 
 </div>
 
 ---
 
-## Technical Expertise
+## 02 / Technical Expertise
 
-> Explore my technical specializations by expanding the sections below.
+> Curiosity is interdisciplinary. So is my work.
+>
+> Expand each specialization to explore my technical experience.
 
 <details open>
-<summary><b>🧠 Generative AI & Agentic Systems</b></summary>
+<summary><b>01 · Generative AI & Agentic Systems</b></summary>
 
 <br/>
 
-![OpenAI](https://img.shields.io/badge/OpenAI-6D28D9?style=flat-square)
-![Anthropic](https://img.shields.io/badge/Anthropic-7C3AED?style=flat-square)
-![LangChain](https://img.shields.io/badge/LangChain-8B5CF6?style=flat-square)
-![LangGraph](https://img.shields.io/badge/LangGraph-6D28D9?style=flat-square)
-![Ollama](https://img.shields.io/badge/Ollama-4338CA?style=flat-square)
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow&theme=dark" alt="AI engineering technologies"/>
+
+<br/>
+
+![OpenAI](https://img.shields.io/badge/OpenAI-242039?style=flat-square)
+![Anthropic](https://img.shields.io/badge/Anthropic-242039?style=flat-square)
+![LangChain](https://img.shields.io/badge/LangChain-7653BD?style=flat-square)
+![LangGraph](https://img.shields.io/badge/LangGraph-7653BD?style=flat-square)
+![Ollama](https://img.shields.io/badge/Ollama-242039?style=flat-square)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-242039?style=flat-square)
 
 - Large language model application development
-- Multi-agent system architecture and orchestration
-- Agentic workflows and tool integration
+- Multi-agent architectures and orchestration
+- Agentic workflows and reasoning systems
 - Prompt engineering and context engineering
 - Structured outputs and schema validation
-- Function calling and tool-enabled agents
-- Human-in-the-loop AI systems
+- Function calling and tool integration
+- Human-in-the-loop workflows
 - Multimodal AI applications
+- Document intelligence and information extraction
 - Model Context Protocol (MCP) exploration
 
 </details>
 
 <details>
-<summary><b>🔍 Retrieval-Augmented Generation & AI Evaluation</b></summary>
+<summary><b>02 · Retrieval-Augmented Generation</b></summary>
 
 <br/>
 
-![RAG](https://img.shields.io/badge/RAG-6D28D9?style=flat-square)
-![BM25](https://img.shields.io/badge/BM25-7C3AED?style=flat-square)
-![FAISS](https://img.shields.io/badge/FAISS-8B5CF6?style=flat-square)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-4338CA?style=flat-square)
-![RAGAS](https://img.shields.io/badge/RAGAS-6D28D9?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-7653BD?style=flat-square)
+![BM25](https://img.shields.io/badge/BM25-242039?style=flat-square)
+![FAISS](https://img.shields.io/badge/FAISS-242039?style=flat-square)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-242039?style=flat-square)
 
-- Hybrid lexical and semantic retrieval
-- BM25, vector search, and embedding models
-- Retrieval fusion and reranking strategies
-- Document ingestion, chunking, and indexing
-- Evidence grounding and citation attribution
-- Retrieval evaluation: Precision, Recall, MRR, and nDCG
-- RAGAS-based evaluation
-- Faithfulness, relevance, and groundedness
-- LLM benchmarking and error analysis
-- Hallucination detection and verification workflows
+- Document ingestion and preprocessing
+- Document chunking and indexing strategies
+- Embedding-based semantic retrieval
+- BM25 and lexical search
+- Hybrid retrieval architectures
+- Retrieval fusion and reranking
+- Vector databases and similarity search
+- Knowledge-grounded generation
+- Citation attribution
+- Evidence-based reasoning
+- Retrieval optimization
 
 </details>
 
 <details>
-<summary><b>📊 Machine Learning & Data Science</b></summary>
+<summary><b>03 · AI Evaluation & Reliability</b></summary>
 
 <br/>
 
-![Python](https://img.shields.io/badge/Python-6D28D9?style=flat-square&logo=python&logoColor=white)
-![R](https://img.shields.io/badge/R-7C3AED?style=flat-square&logo=r&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-8B5CF6?style=flat-square)
-![PyTorch](https://img.shields.io/badge/PyTorch-4338CA?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-6D28D9?style=flat-square)
+![RAGAS](https://img.shields.io/badge/RAGAS-7653BD?style=flat-square)
+![LLM Evaluation](https://img.shields.io/badge/LLM_Evaluation-242039?style=flat-square)
+![Benchmarking](https://img.shields.io/badge/Benchmarking-242039?style=flat-square)
+
+- Evaluation-driven AI development
+- Retrieval metrics: Precision, Recall, MRR, and nDCG
+- RAGAS-based evaluation
+- Faithfulness and answer relevance
+- Evidence grounding and attribution
+- LLM-as-a-judge evaluation
+- Structured output validation
+- Hallucination mitigation
+- Model benchmarking and comparison
+- Error analysis and failure handling
+- Verification and bounded correction workflows
+- Human review and oversight
+
+</details>
+
+<details>
+<summary><b>04 · Machine Learning & Data Science</b></summary>
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=python,r,sklearn,pytorch,tensorflow&theme=dark" alt="Machine learning technologies"/>
+
+<br/>
 
 - Supervised and unsupervised learning
-- Predictive modeling and statistical analysis
-- Classification, regression, and clustering
+- Predictive modeling
+- Classification and regression
+- Clustering and segmentation
 - Anomaly detection
 - Feature engineering and selection
 - Natural language processing
-- Model interpretability and evaluation
-- Hypothesis testing and experimentation
+- Statistical modeling
+- Hypothesis testing
+- Experimental design
 - Hyperparameter optimization
+- Model interpretability
 - Geospatial analytics
 
 </details>
 
 <details>
-<summary><b>⚙️ Data Engineering & Analytics</b></summary>
+<summary><b>05 · Data Engineering & Analytics</b></summary>
 
 <br/>
 
-![SQL](https://img.shields.io/badge/SQL-6D28D9?style=flat-square)
-![Apache Spark](https://img.shields.io/badge/Apache_Spark-7C3AED?style=flat-square)
-![Pandas](https://img.shields.io/badge/Pandas-8B5CF6?style=flat-square)
-![NumPy](https://img.shields.io/badge/NumPy-4338CA?style=flat-square)
-![BigQuery](https://img.shields.io/badge/BigQuery-6D28D9?style=flat-square)
+<img src="https://skillicons.dev/icons?i=python,postgres,mysql&theme=dark" alt="Data engineering technologies"/>
+
+<br/>
+
+![PySpark](https://img.shields.io/badge/PySpark-242039?style=flat-square)
+![Pandas](https://img.shields.io/badge/Pandas-242039?style=flat-square)
+![NumPy](https://img.shields.io/badge/NumPy-242039?style=flat-square)
+![BigQuery](https://img.shields.io/badge/BigQuery-7653BD?style=flat-square)
+![Tableau](https://img.shields.io/badge/Tableau-242039?style=flat-square)
+![Power BI](https://img.shields.io/badge/Power_BI-242039?style=flat-square)
 
 - ETL and data processing pipelines
-- Distributed data processing with PySpark
+- Distributed computing with Apache Spark
+- Large-scale data analysis
 - Data quality and validation
-- Structured and unstructured data
-- SQL and database design
+- SQL and relational databases
+- Structured and unstructured data processing
 - Exploratory data analysis
-- Business intelligence and visualization
-- Tableau and Power BI
+- Business intelligence
+- Data visualization
 
 </details>
 
 <details>
-<summary><b>☁️ Backend Engineering, Cloud & MLOps</b></summary>
+<summary><b>06 · Cloud, Backend Engineering & MLOps</b></summary>
 
 <br/>
 
-![FastAPI](https://img.shields.io/badge/FastAPI-6D28D9?style=flat-square)
-![Docker](https://img.shields.io/badge/Docker-7C3AED?style=flat-square)
-![Azure](https://img.shields.io/badge/Azure-8B5CF6?style=flat-square)
-![AWS](https://img.shields.io/badge/AWS-4338CA?style=flat-square)
-![GCP](https://img.shields.io/badge/GCP-6D28D9?style=flat-square)
-![MLflow](https://img.shields.io/badge/MLflow-7C3AED?style=flat-square)
+<img src="https://skillicons.dev/icons?i=fastapi,docker,azure,aws,gcp,git,github,nginx&theme=dark" alt="Cloud and backend technologies"/>
 
-- REST API design and backend development
-- Containerization and service integration
+<br/>
+
+![MLflow](https://img.shields.io/badge/MLflow-7653BD?style=flat-square)
+![Vertex AI](https://img.shields.io/badge/Vertex_AI-242039?style=flat-square)
+![Cosmos DB](https://img.shields.io/badge/Cosmos_DB-242039?style=flat-square)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-242039?style=flat-square)
+
+- REST API development
+- Backend AI service integration
+- Containerization and deployment
 - Azure OpenAI and Azure Cosmos DB
-- AWS Lambda and cloud-based services
 - Google Cloud and Vertex AI
-- Model lifecycle management
-- Git, GitHub Actions, and CI/CD
-- Logging, observability, and error handling
-- Modular and scalable system architecture
+- AWS Lambda and serverless services
+- Machine learning lifecycle management
+- CI/CD and workflow automation
+- Modular software architectures
+- Logging and error handling
+
+</details>
+
+<details>
+<summary><b>07 · Software Engineering & Development</b></summary>
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=js,ts,react,html,css,git,vercel&theme=dark" alt="Software engineering technologies"/>
+
+<br/>
+
+- Full-stack application development
+- API integrations
+- Modular and reusable software components
+- Real-time collaborative systems
+- State management
+- Interactive user interfaces
+- Software testing and debugging
+- Version control and documentation
 
 </details>
 
 ---
 
-## Explore My Work
+## 03 / Explore My Work
 
 <div align="center">
 
-**Different domains. Complex problems. One curiosity-driven approach.**
+*Different domains. Complex problems. Meaningful solutions.*
 
-[Healthcare AI](#healthcare-ai) •
-[Agentic AI](#agentic-ai) •
-[Enterprise AI](#enterprise-ai) •
-[Applied ML](#applied-machine-learning) •
-[Multimodal AI](#multimodal-ai) •
-[Software Engineering](#software-engineering)
+<br/>
+
+[![Healthcare AI](https://img.shields.io/badge/Healthcare_AI-7653BD?style=flat-square)](#healthcare-ai)
+[![Agentic AI](https://img.shields.io/badge/Agentic_AI-242039?style=flat-square)](#agentic-ai)
+[![Enterprise AI](https://img.shields.io/badge/Enterprise_AI-242039?style=flat-square)](#enterprise-ai)
+[![Applied ML](https://img.shields.io/badge/Applied_ML-7653BD?style=flat-square)](#applied-machine-learning)
+[![Multimodal AI](https://img.shields.io/badge/Multimodal_AI-242039?style=flat-square)](#multimodal-ai)
+[![Software Engineering](https://img.shields.io/badge/Software_Engineering-242039?style=flat-square)](#software-engineering)
 
 </div>
+
+### Featured Work
+
+| Project | Domain | Technical Focus |
+|---|---|---|
+| Clinical SOAP | Healthcare AI | Evidence-grounded LLM systems |
+| Phoenix AI | Enterprise AI | Hybrid RAG and AI infrastructure |
+| IEP & 504 Review Assistant | Agentic AI | Multi-agent orchestration |
+| HERE Technologies Capstone | Applied ML | Geospatial predictive modeling |
+| Nevara | Generative AI | LLM evaluation and conversation intelligence |
+| Quill Nest | Software Engineering | Real-time collaboration |
+
+> Expand the projects below to explore the problems, solutions, and technical implementations.
 
 ### Healthcare AI
 
 <details open>
-<summary><b>Clinical SOAP | Evidence-Grounded Clinical Documentation</b></summary>
+<summary><b>Clinical SOAP · Evidence-Grounded Clinical Documentation</b></summary>
 
 <br/>
 
-![Healthcare](https://img.shields.io/badge/Healthcare_AI-6D28D9?style=flat-square)
-![LLM](https://img.shields.io/badge/LLM_Engineering-7C3AED?style=flat-square)
-![Evaluation](https://img.shields.io/badge/AI_Evaluation-8B5CF6?style=flat-square)
+![Healthcare AI](https://img.shields.io/badge/Healthcare_AI-7653BD?style=flat-square)
+![LLM Engineering](https://img.shields.io/badge/LLM_Engineering-242039?style=flat-square)
+![Evaluation](https://img.shields.io/badge/AI_Evaluation-242039?style=flat-square)
 
-**The problem**
+**Problem**
 
-Clinical documentation is time-intensive and requires accurate representation of information discussed during patient visits.
+Clinical documentation requires transforming complex patient-provider conversations into structured, accurate, and clinically meaningful records.
 
-**The solution**
+**Solution**
 
-A clinical documentation prototype that transforms patient-visit transcripts into structured SOAP notes, with an emphasis on evidence grounding, verification, and human review.
+An AI-powered clinical documentation prototype that converts clinical conversations into structured SOAP notes with an emphasis on evidence grounding, reliability, verification, and human review.
 
 **Engineering highlights**
 
-- Transcript normalization and preprocessing
-- Structured clinical information extraction
-- SOAP note generation and schema validation
+- Clinical transcript processing
+- Structured information extraction
+- SOAP note generation
+- Schema validation
 - Evidence attribution and verification
+- Hallucination mitigation
 - Bounded correction workflows
+- Evaluation-driven development
 - Human-in-the-loop review
-- Evaluation-driven iterative development
 
-**Technical stack:** Python, LLM APIs, Streamlit, structured outputs, evaluation pipelines.
+**Technical focus**
 
-<!-- Add the following link once the repository is approved for public sharing:
-[Explore repository](https://github.com/missmathpati/clinical-soap)
+Python · LLM APIs · Structured Outputs · Document Intelligence · AI Evaluation
+
+<!--
+Add the exact repository link after confirming
+the project is approved for public sharing.
 -->
 
 </details>
 
 <details>
-<summary><b>MedsXplore | AI-Powered Medicine Information</b></summary>
+<summary><b>MedsXplore · AI-Powered Medicine Information</b></summary>
 
 <br/>
 
-An intelligent application designed to improve access to pharmaceutical information using OCR, NLP, and multilingual processing.
+![OCR](https://img.shields.io/badge/OCR-7653BD?style=flat-square)
+![NLP](https://img.shields.io/badge/NLP-242039?style=flat-square)
+![Copyrighted](https://img.shields.io/badge/Copyrighted_Application-242039?style=flat-square)
+
+An intelligent application designed to improve access to medicine information using optical character recognition, natural language processing, and multilingual information extraction.
 
 **Engineering highlights**
 
@@ -241,7 +335,7 @@ An intelligent application designed to improve access to pharmaceutical informat
 - Pharmaceutical information extraction
 - Multilingual information accessibility
 
-**Recognition:** Officially copyrighted by the Government of India.
+**Recognition:** Copyright registered with the Government of India.
 
 </details>
 
@@ -252,103 +346,148 @@ An intelligent application designed to improve access to pharmaceutical informat
 
 <br/>
 
-![Agents](https://img.shields.io/badge/Multi_Agent_AI-6D28D9?style=flat-square)
-![LangGraph](https://img.shields.io/badge/LangGraph-7C3AED?style=flat-square)
+![Agentic AI](https://img.shields.io/badge/Agentic_AI-7653BD?style=flat-square)
+![LangGraph](https://img.shields.io/badge/LangGraph-242039?style=flat-square)
+![Document Intelligence](https://img.shields.io/badge/Document_Intelligence-242039?style=flat-square)
 
-A multi-agent document intelligence system designed to support the analysis of Individualized Education Programs and Section 504 accommodation plans.
+**Problem**
+
+Reviewing educational accommodation plans requires detailed document analysis, specialized knowledge, and careful consideration of supporting evidence.
+
+**Solution**
+
+A multi-agent AI system designed to support the analysis of Individualized Education Programs and Section 504 accommodation plans.
 
 **Engineering highlights**
 
-- Specialized agent orchestration
-- Structured document understanding
-- Evidence-grounded analysis
-- Modular workflow design
-- Human oversight and explainability
+- Multi-agent orchestration
+- Specialized analytical workflows
+- Structured document extraction
+- Evidence-grounded reasoning
+- Modular workflow architecture
+- Explainability and human oversight
 
-**Technical stack:** Python, LangGraph, LLMs, document intelligence.
+**Technical focus**
+
+Python · LangGraph · LLMs · Document Intelligence · Agent Orchestration
 
 </details>
 
 ### Enterprise AI
 
 <details>
-<summary><b>Phoenix AI | University of Chicago CTO Office</b></summary>
+<summary><b>Phoenix AI · University of Chicago CTO Office</b></summary>
 
 <br/>
 
-![Enterprise](https://img.shields.io/badge/Enterprise_AI-6D28D9?style=flat-square)
-![RAG](https://img.shields.io/badge/Hybrid_RAG-7C3AED?style=flat-square)
-![Azure](https://img.shields.io/badge/Azure_OpenAI-8B5CF6?style=flat-square)
+![Enterprise AI](https://img.shields.io/badge/Enterprise_AI-7653BD?style=flat-square)
+![Hybrid RAG](https://img.shields.io/badge/Hybrid_RAG-242039?style=flat-square)
+![Azure OpenAI](https://img.shields.io/badge/Azure_OpenAI-242039?style=flat-square)
 
-Contributed to the development of an enterprise AI platform supporting the University of Chicago community.
+Contributed to the development of an enterprise generative AI platform supporting institutional knowledge access, intelligent assistants, and AI-enabled workflows.
 
 **Engineering highlights**
 
-- Hybrid retrieval using BM25 and vector search
-- Institutional knowledge retrieval
-- HR, compliance, and policy-oriented AI applications
-- Web search and tool integration
+- Hybrid RAG pipelines for institutional knowledge
+- BM25 and semantic retrieval
+- Retrieval reranking
+- HR, compliance, and policy knowledge systems
+- Internet search integration
 - Custom assistant creation
-- Document processing and code execution capabilities
-- Containerized AI services
+- Document processing and knowledge uploads
+- Code execution capabilities
+- Cloud-integrated AI services
 
-**Technical stack:** Python, Azure OpenAI, Docker, Cosmos DB, Nginx, RAG.
+**Technical focus**
+
+Python · Azure OpenAI · GPT-4o · Docker · Cosmos DB · Nginx · Hybrid Retrieval
 
 </details>
 
 <details>
-<summary><b>Nevara | AI-Powered Sales Coaching</b></summary>
+<summary><b>Nevara · AI-Powered Sales Coaching</b></summary>
 
 <br/>
 
-An LLM-powered conversation intelligence platform that analyzes sales interactions and generates structured coaching feedback.
+![Generative AI](https://img.shields.io/badge/Generative_AI-7653BD?style=flat-square)
+![Evaluation](https://img.shields.io/badge/LLM_Evaluation-242039?style=flat-square)
+![FastAPI](https://img.shields.io/badge/FastAPI-242039?style=flat-square)
+
+An AI-powered conversation intelligence platform designed to analyze sales interactions and provide structured, actionable coaching feedback.
 
 **Engineering highlights**
 
-- Conversation analysis and information extraction
-- LLM evaluation and benchmarking
-- Structured coaching feedback
+- LLM-powered conversation analysis
+- Structured information extraction
+- Evaluation framework development
+- Expert-model agreement analysis
+- Prompt engineering and optimization
 - Backend AI service development
-- Improved expert-model evaluation agreement from 54% to 82%
 
-**Technical stack:** Python, LLMs, FastAPI, AWS Lambda.
+**Technical focus**
 
-</details>
-
-<details>
-<summary><b>Ask-ADS | Academic Knowledge Assistant</b></summary>
-
-<br/>
-
-A retrieval-augmented conversational assistant for answering academic, curriculum, and program-related questions using official university documentation.
-
-**Technical stack:** Python, LLMs, RAG, semantic retrieval.
-
-[Explore repository](https://github.com/missmathpati/MS-ADS-BOT)
+Python · LLMs · FastAPI · AWS Lambda · AI Evaluation
 
 </details>
 
 <details>
-<summary><b>LawGPT | Accessible Legal Intelligence</b></summary>
+<summary><b>MS-ADS AI Assistant · Academic Knowledge Retrieval</b></summary>
 
 <br/>
 
-An AI-powered legal information assistant designed to simplify access to Indian legal documents through conversational AI, multilingual support, and NLP.
+A retrieval-augmented conversational assistant for answering academic, curriculum, and program-related questions using university documentation.
 
-**Technical focus:** Document intelligence, conversational AI, multilingual NLP.
+**Engineering highlights**
+
+- Document ingestion
+- Semantic search
+- Knowledge-grounded question answering
+- Conversational AI
+
+**Technical focus**
+
+Python · LLMs · RAG · Semantic Retrieval
+
+[![Repository](https://img.shields.io/badge/Explore_Repository-7653BD?style=flat-square&logo=github)](https://github.com/missmathpati/MS-ADS-BOT)
+
+</details>
+
+<details>
+<summary><b>LawGPT · Accessible Legal Intelligence</b></summary>
+
+<br/>
+
+An AI-powered legal information assistant designed to improve access to and understanding of Indian legal documents through conversational AI and multilingual processing.
+
+**Engineering highlights**
+
+- Legal document intelligence
+- Natural language processing
+- Conversational question answering
+- Multilingual information accessibility
+
+**Technical focus**
+
+NLP · LLMs · RAG · Document Intelligence
 
 </details>
 
 ### Applied Machine Learning
 
-<details>
-<summary><b>🏆 HERE Technologies | Map Freshness & POI Change Detection</b></summary>
+<details open>
+<summary><b>🏆 HERE Technologies · Map Freshness & POI Change Detection</b></summary>
 
 <br/>
 
-![Award](https://img.shields.io/badge/Best_in_Show-A78BFA?style=flat-square)
-![ML](https://img.shields.io/badge/Applied_ML-6D28D9?style=flat-square)
-![Geospatial](https://img.shields.io/badge/Geospatial_Analytics-7C3AED?style=flat-square)
+![Best in Show](https://img.shields.io/badge/Best_in_Show-C5A46D?style=flat-square)
+![Applied ML](https://img.shields.io/badge/Applied_ML-7653BD?style=flat-square)
+![Geospatial](https://img.shields.io/badge/Geospatial_Analytics-242039?style=flat-square)
+
+**Problem**
+
+Maintaining accurate and up-to-date Points of Interest is a complex challenge in large-scale mapping systems.
+
+**Solution**
 
 Developed a data-driven framework for identifying stale and inconsistent Points of Interest using multi-source location data.
 
@@ -356,84 +495,114 @@ Developed a data-driven framework for identifying stale and inconsistent Points 
 
 - Geospatial data analysis
 - Feature engineering
-- Predictive classification
-- Entity matching and change detection
-- Freshness scoring and update prioritization
+- Predictive modeling
+- Entity matching
+- Change detection
+- Freshness scoring
+- Map update prioritization
 
-**Recognition:** Best in Show, University of Chicago MS Applied Data Science Capstone Showcase.
+**Recognition**
+
+Best in Show Award, University of Chicago MS Applied Data Science Capstone Showcase.
 
 **Industry partner:** HERE Technologies.
 
 </details>
 
 <details>
-<summary><b>Network Traffic | Anomaly Detection</b></summary>
+<summary><b>Network Traffic · Anomaly Detection</b></summary>
 
 <br/>
 
-Machine learning pipelines for identifying anomalous network behavior and distinguishing malicious from benign traffic.
+Machine learning pipelines for identifying anomalous network behavior and distinguishing malicious from benign network traffic.
 
-**Technical stack:** Python, Isolation Forest, Random Forest, Logistic Regression.
+**Technical focus**
 
-[Explore repository](https://github.com/missmathpati/Network-Traffic-Patterns)
+Python · Isolation Forest · Random Forest · Logistic Regression · Cybersecurity Analytics
+
+[![Repository](https://img.shields.io/badge/Explore_Repository-7653BD?style=flat-square&logo=github)](https://github.com/missmathpati/Network-Traffic-Patterns)
 
 </details>
 
 <details>
-<summary><b>StackOverflow | Large-Scale NLP Analytics</b></summary>
+<summary><b>StackOverflow · Large-Scale NLP Analytics</b></summary>
 
 <br/>
 
-Distributed NLP and machine learning pipelines analyzing over 30GB of developer-generated content.
+Distributed machine learning and NLP pipelines for analyzing over 30GB of developer-generated content.
 
 **Engineering highlights**
 
-- Distributed data processing
+- Large-scale distributed data processing
 - Text classification
 - Engagement analysis
-- Semantic pattern discovery
+- Semantic pattern identification
+- Machine learning pipelines
 
-**Technical stack:** PySpark, Spark ML, NLP.
+**Technical focus**
+
+PySpark · Apache Spark · Spark ML · NLP
+
+</details>
+
+<details>
+<summary><b>Cyberbullying Detection · Published ML Research</b></summary>
+
+<br/>
+
+Investigated machine learning approaches to cyberbullying detection and the relationship between engagement metrics and online behavior.
+
+**Technical focus**
+
+Natural Language Processing · Classification · Feature Engineering · Model Evaluation
+
+**Recognition:** IEEE, Scopus-indexed research publication.
 
 </details>
 
 ### Multimodal AI
 
 <details>
-<summary><b>Ask-Lumi | Intelligent Shopping Assistant</b></summary>
+<summary><b>Ask-Lumi · Intelligent Shopping Assistant</b></summary>
 
 <br/>
 
-A multimodal AI assistant combining visual and textual understanding to support intelligent product discovery.
+A multimodal AI-powered shopping assistant combining visual and textual understanding for intelligent product discovery.
 
-**Technical focus**
+**Engineering highlights**
 
-- Image and text understanding
+- Image understanding
+- Text understanding
 - Multimodal retrieval
 - Semantic similarity
 - Conversational product discovery
 
-[Explore repository](https://github.com/missmathpati/Ask-Lumi)
+**Technical focus**
+
+GPT-4o · CLIP · Multimodal AI · Semantic Retrieval
+
+[![Repository](https://img.shields.io/badge/Explore_Repository-7653BD?style=flat-square&logo=github)](https://github.com/missmathpati/Ask-Lumi)
 
 </details>
 
 ### Software Engineering
 
 <details>
-<summary><b>Quill Nest | Real-Time Collaborative Editor</b></summary>
+<summary><b>Quill Nest · Real-Time Collaborative Document Editor</b></summary>
 
 <br/>
 
 A collaborative document editing application designed to support real-time multi-user interactions.
 
-**Technical focus**
+**Engineering highlights**
 
-- Full-stack development
+- Full-stack application development
 - Real-time communication
 - Document state synchronization
 - Collaborative editing
+- Interactive user experience
 
-[Explore live application](https://quill-nest-editor.netlify.app/)
+[![Live Demo](https://img.shields.io/badge/Explore_Live_Application-7653BD?style=flat-square&logo=netlify)](https://quill-nest-editor.netlify.app/)
 
 </details>
 
@@ -441,134 +610,182 @@ A collaborative document editing application designed to support real-time multi
 
 <div align="center">
 
-[![All Projects](https://img.shields.io/badge/Discover_More_Projects-6D28D9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/missmathpati?tab=repositories)
-[![Portfolio](https://img.shields.io/badge/Visit_My_Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://missmathpati.vercel.app/)
+[![All Projects](https://img.shields.io/badge/Explore_All_Repositories-242039?style=for-the-badge&logo=github&logoColor=white)](https://github.com/missmathpati?tab=repositories)
+
+[![Portfolio](https://img.shields.io/badge/Visit_My_Portfolio-7653BD?style=for-the-badge&logo=vercel&logoColor=white)](https://missmathpati.vercel.app/)
 
 </div>
 
 ---
 
-## My Engineering Journey
+## 04 / My Engineering Journey
+
+*Every chapter brings new questions, challenges, and possibilities.*
 
 <details open>
-<summary><b>01 | Computer Engineering</b></summary>
+<summary><b>Chapter 01 · The Foundations</b></summary>
 
 <br/>
 
-**B.Tech in Computer Engineering**
+### Computer Engineering
 
-Gold Medalist • University Rank 1 • GPA: 9.99/10
+**Gold Medalist · University Rank 1 · GPA: 9.99/10**
 
-Built my foundation in computer science, software engineering, algorithms, machine learning, and applied research.
+Built my foundation in computer science, algorithms, software engineering, machine learning, and research.
 
-Published IEEE research and developed MedsXplore, a copyrighted healthcare application.
+- Published IEEE research on cyberbullying detection.
+- Developed MedsXplore, a copyrighted healthcare application.
+- Founded and chaired the RAIT ACM Women Chapter.
+- Explored the intersection of technology and real-world problems.
 
 </details>
 
 <details>
-<summary><b>02 | Applied Data Science at UChicago</b></summary>
+<summary><b>Chapter 02 · Expanding Perspectives</b></summary>
 
 <br/>
 
-**M.S. in Applied Data Science**
+### University of Chicago
 
-University of Chicago • GPA: 4.0/4.0
+**Master of Science in Applied Data Science · GPA: 4.0/4.0**
 
 Expanded my expertise in statistical modeling, machine learning, distributed computing, NLP, and data engineering.
 
-Received the Best in Show Award for my capstone project in collaboration with HERE Technologies.
+Collaborated with HERE Technologies on an applied machine learning capstone that received the Best in Show Award.
 
 </details>
 
 <details>
-<summary><b>03 | Building Production AI Systems</b></summary>
+<summary><b>Chapter 03 · Engineering Intelligent Systems</b></summary>
 
 <br/>
 
-**AI/ML Engineer | University of Chicago CTO Office**
+### University of Chicago CTO Office
 
-Developed enterprise AI capabilities, hybrid RAG pipelines, intelligent assistants, and cloud-integrated AI services.
+**AI/ML Engineer**
 
-**Machine Learning Engineering | Blue AI Labs**
+Worked on enterprise generative AI applications, hybrid retrieval systems, intelligent assistants, and cloud-based AI infrastructure.
 
-Worked on LLM-powered sales coaching, evaluation frameworks, and backend AI services.
+### Blue AI Labs
+
+**Machine Learning Engineering**
+
+Developed LLM-powered conversation intelligence, sales coaching, evaluation frameworks, and backend AI services.
 
 </details>
 
 <details>
-<summary><b>04 | Agentic AI & Intelligent Automation</b></summary>
+<summary><b>Chapter 04 · Building Beyond the Model</b></summary>
 
 <br/>
 
-**Data Science Fellow | Chicago Education Advocacy Cooperative**
+### Chicago Education Advocacy Cooperative
 
-Worked on multi-agent document intelligence, specialized AI workflows, evidence-grounded reasoning, and human oversight.
+**Data Science Fellow**
 
-Continued expanding my expertise in AI evaluation, clinical documentation, and reliable LLM system design.
+Worked on multi-agent document intelligence, agent orchestration, specialized analytical workflows, and evidence-grounded AI systems.
+
+Continued exploring clinical AI, evaluation-driven development, and reliable system architectures.
 
 </details>
 
 <details>
-<summary><b>05 | The Next Chapter</b></summary>
+<summary><b>Chapter 05 · The Journey Continues</b></summary>
 
 <br/>
 
-**Incoming Data Scientist**
+Continuing to build at the intersection of AI engineering, data science, software development, and meaningful real-world impact.
 
-Continuing my journey at the intersection of artificial intelligence, data science, engineering, and real-world business impact.
+There is always another problem to understand, another system to improve, and another perspective to explore.
 
-Always curious. Always learning. Always building.
+**Embark. Empower. Embrace.**
 
 </details>
 
 ---
 
-## Recognition
+## 05 / Recognition
 
-| Achievement | Recognition |
+<div align="center">
+
+![Academic Excellence](https://img.shields.io/badge/Academic_Excellence-C5A46D?style=flat-square)
+![Research](https://img.shields.io/badge/Research-7653BD?style=flat-square)
+![Leadership](https://img.shields.io/badge/Leadership-242039?style=flat-square)
+![Innovation](https://img.shields.io/badge/Innovation-242039?style=flat-square)
+
+</div>
+
+| Recognition | Achievement |
 |---|---|
-| 🏆 Best in Show | University of Chicago MS-ADS Capstone Showcase, HERE Technologies |
-| 🥇 Gold Medalist | B.Tech Computer Engineering |
+| 🏆 Best in Show Award | University of Chicago Capstone Showcase, HERE Technologies |
+| 🥇 Gold Medalist | B.Tech in Computer Engineering |
 | 🎓 University Rank 1 | Undergraduate GPA: 9.99/10 |
 | 📚 Academic Excellence | University of Chicago GPA: 4.0/4.0 |
-| 📄 IEEE Research Publication | Scopus-indexed research on cyberbullying detection |
+| 📄 IEEE Research Author | Scopus-indexed publication on cyberbullying detection |
 | ©️ Copyright Holder | MedsXplore, Government of India |
 | 👩‍💻 Founder & Chairperson | RAIT ACM Women Chapter |
 | 💡 Smart India Hackathon | LawGPT |
-| 🎙️ Top 1000 Speakers | Super Speaker Season 2, selected from over 211,000 participants |
+| 🎙️ Top 1000 Speakers | Super Speaker Season 2 |
 
 ---
 
-## Currently Exploring
+## 06 / Currently Exploring
+
+<div align="center">
+
+*There is always more to learn.*
+
+</div>
 
 ```python
-interests = {
-    "agentic_ai": [
-        "Multi-agent orchestration",
-        "Tool-enabled reasoning",
-        "Agentic RAG"
-    ],
-    "ai_reliability": [
-        "Evaluation-driven development",
-        "Evidence grounding",
-        "Verification and correction"
-    ],
-    "system_design": [
-        "Scalable AI architectures",
-        "Context engineering",
-        "Human-in-the-loop systems"
-    ],
-    "next": "Keep building things that matter."
-}
+class AkankshaMathpati:
+
+    def __init__(self):
+        self.role = [
+            "AI Engineer",
+            "Data Scientist"
+        ]
+
+        self.interests = {
+            "intelligence": [
+                "Agentic AI",
+                "Multi-agent systems",
+                "Context engineering",
+                "Advanced RAG"
+            ],
+
+            "reliability": [
+                "LLM evaluation",
+                "Evidence grounding",
+                "AI verification",
+                "Human-in-the-loop systems"
+            ],
+
+            "engineering": [
+                "Scalable AI architectures",
+                "Production ML",
+                "Intelligent automation",
+                "AI infrastructure"
+            ]
+        }
+
+        self.motto = (
+            "Embark. Empower. Embrace."
+        )
+
+    def next_step(self):
+        return "Stay curious. Keep building."
 ```
 
 ---
 
-## Beyond Engineering
+## 07 / Beyond Engineering
 
-I'm equally curious about psychology, philosophy, human behavior, creativity, and the intersection of technology and society.
+Technology is only one dimension of my curiosity.
 
-I write about these interests in my publication:
+Beyond engineering, I'm drawn to psychology, philosophy, human behavior, creativity, and the questions that shape how we experience the world.
+
+I explore these ideas through my writing.
 
 <div align="center">
 
@@ -576,7 +793,7 @@ I write about these interests in my publication:
 
 *An exploration of life, human behavior, relationships, and the art of paying attention.*
 
-[![Substack](https://img.shields.io/badge/Read_My_Writing-7C3AED?style=for-the-badge&logo=substack&logoColor=white)](https://theaesthetenextdoor.substack.com/)
+[![Substack](https://img.shields.io/badge/Explore_My_Writing-7653BD?style=for-the-badge&logo=substack&logoColor=white)](https://theaesthetenextdoor.substack.com/)
 
 </div>
 
@@ -588,23 +805,19 @@ I write about these interests in my publication:
 
 ---
 
-## Recent Activity
+## 08 / Recent Activity
 
 ### Recently Updated Repositories
 
 <!-- REPOS:START -->
-- <a href="https://github.com/missmathpati/portfolio-v2"><b>portfolio-v2</b></a> | TypeScript<br/>Explore repository
-- <a href="https://github.com/missmathpati/missmathpati.github.io"><b>missmathpati.github.io</b></a> | HTML<br/>My Portfolio website.
-- <a href="https://github.com/missmathpati/Here-Places-Capstone-Project"><b>Here-Places-Capstone-Project</b></a> | Project<br/>Best in Show — ML System for Map Freshness Detection at Scale (HERE Technologies × UChicago)
-- <a href="https://github.com/missmathpati/LawGPT"><b>LawGPT</b></a> | Jupyter Notebook<br/>Explore repository
-- <a href="https://github.com/missmathpati/MedsXplore"><b>MedsXplore</b></a> | Project<br/>My copyrighted project MedsXplore- Unlock Medicinal Insights.
+[Explore my public repositories](https://github.com/missmathpati?tab=repositories)
 <!-- REPOS:END -->
 
 ### Contribution Activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=missmathpati&bg_color=171422&color=C4B5FD&line=8B5CF6&point=DDD6FE&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=missmathpati&bg_color=0D0D14&color=C4B5FD&line=9D83DF&point=F5F3FF&area=true&hide_border=true&custom_title=The%20Art%20of%20Consistent%20Progress" width="100%" alt="GitHub contribution activity"/>
 
 </div>
 
@@ -612,17 +825,27 @@ I write about these interests in my publication:
 
 <div align="center">
 
-### Let's build something meaningful.
-
-[Portfolio](https://missmathpati.vercel.app/) •
-[LinkedIn](https://www.linkedin.com/in/akanksha-a-mathpati/) •
-[Email](mailto:akankshamathpati8@gmail.com) •
-[Substack](https://theaesthetenextdoor.substack.com/)
+### Every great idea begins with curiosity.
 
 <br/>
 
-*Curiosity is the constant. Everything else is an experiment.*
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=600&size=28&duration=3000&pause=2500&color=9D83DF&center=true&vCenter=true&width=500&lines=Embark.;Empower.;Embrace." alt="Personal motto"/>
+</a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:171422,50:6D28D9,100:C4B5FD&height=100&section=footer" width="100%" alt="Purple decorative footer"/>
+<br/>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-7653BD?style=flat-square&logo=vercel)](https://missmathpati.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-242039?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/akanksha-a-mathpati/)
+[![GitHub](https://img.shields.io/badge/GitHub-242039?style=flat-square&logo=github)](https://github.com/missmathpati)
+[![Substack](https://img.shields.io/badge/Substack-242039?style=flat-square&logo=substack)](https://theaesthetenextdoor.substack.com/)
+
+<br/>
+
+<sub>Designed with curiosity. Built with intention.</sub>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0D14,50:242039,100:0D0D14&height=35&section=footer" width="100%" alt="Midnight footer"/>
 
 </div>
