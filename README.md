@@ -1,23 +1,20 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0D14,50:242039,100:0D0D14&height=65&section=header" width="100%" alt="Midnight header"/>
+<table>
+<tr>
+<td width="72%" align="center" valign="middle">
+<img src="./profile-hero.gif" width="100%" alt="Akanksha Mathpati | AI Engineer & Data Scientist | Embark. Empower. Embrace."/>
+</td>
+<td width="28%" align="center" valign="middle">
+<img src="./akanksha-hello.gif" width="100%" alt="Hi! I'm Akanksha!"/>
+</td>
+</tr>
+</table>
 
 <br/>
 
-<sub>H E L L O , &nbsp; W O R L D . &nbsp; I ' M</sub>
-
-# Akanksha Mathpati
-
-## AI Engineer & Data Scientist
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=600&size=30&duration=3000&pause=2000&color=9D83DF&center=true&vCenter=true&width=650&height=65&lines=Embark.+Empower.+Embrace.;Curiosity+meets+code.;Intelligence+meets+impact.;Always+learning.+Always+building." alt="Animated introduction"/>
-</a>
-
-<br/>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-7653BD?style=for-the-badge&logo=vercel&logoColor=white)](https://missmathpati.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Explore_My_Portfolio-7653BD?style=for-the-badge&logo=vercel&logoColor=white)](https://missmathpati.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-242039?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akanksha-a-mathpati/)
 [![Email](https://img.shields.io/badge/Email-242039?style=for-the-badge&logo=gmail&logoColor=white)](mailto:akankshamathpati8@gmail.com)
 
@@ -44,17 +41,17 @@
 
 ## 01 / About Me
 
-I'm Akanksha, an AI Engineer and Data Scientist passionate about building intelligent systems that are reliable, scalable, and meaningful.
+I'm Akanksha, an **AI Engineer and Data Scientist** passionate about building intelligent systems that are reliable, scalable, and meaningful.
 
 My work brings together artificial intelligence, machine learning, data science, and software engineering. From enterprise generative AI platforms and multi-agent architectures to clinical document intelligence and predictive modeling, I enjoy translating complex problems into thoughtfully engineered solutions.
 
-I hold a Master's in Applied Data Science from the University of Chicago, where I graduated with a 4.0 GPA and received the Best in Show Capstone Award. I completed my undergraduate degree in Computer Engineering as a Gold Medalist and University Rank 1.
+I hold a Master's in Applied Data Science from the **University of Chicago**, where I graduated with a **4.0 GPA** and received the **Best in Show Capstone Award**. I completed my undergraduate degree in Computer Engineering as a **Gold Medalist and University Rank 1**.
 
 My experience spans the entire AI development lifecycle, including architecture, implementation, experimentation, evaluation, deployment, and continuous improvement.
 
 <div align="center">
 
-*Embark on challenges. Empower through knowledge. Embrace possibilities.*
+*Embark. Empower. Embrace.*
 
 </div>
 
@@ -67,7 +64,7 @@ My experience spans the entire AI development lifecycle, including architecture,
 > Expand each specialization to explore my technical experience.
 
 <details open>
-<summary><b>01 · Generative AI & Agentic Systems</b></summary>
+<summary><b>🧠 01 · Generative AI & Agentic Systems</b></summary>
 
 <br/>
 
@@ -96,7 +93,7 @@ My experience spans the entire AI development lifecycle, including architecture,
 </details>
 
 <details>
-<summary><b>02 · Retrieval-Augmented Generation</b></summary>
+<summary><b>🔍 02 · Retrieval-Augmented Generation</b></summary>
 
 <br/>
 
@@ -120,7 +117,7 @@ My experience spans the entire AI development lifecycle, including architecture,
 </details>
 
 <details>
-<summary><b>03 · AI Evaluation & Reliability</b></summary>
+<summary><b>🧪 03 · AI Evaluation & Reliability</b></summary>
 
 <br/>
 
@@ -144,7 +141,7 @@ My experience spans the entire AI development lifecycle, including architecture,
 </details>
 
 <details>
-<summary><b>04 · Machine Learning & Data Science</b></summary>
+<summary><b>📊 04 · Machine Learning & Data Science</b></summary>
 
 <br/>
 
@@ -169,7 +166,7 @@ My experience spans the entire AI development lifecycle, including architecture,
 </details>
 
 <details>
-<summary><b>05 · Data Engineering & Analytics</b></summary>
+<summary><b>⚙️ 05 · Data Engineering & Analytics</b></summary>
 
 <br/>
 
@@ -197,7 +194,7 @@ My experience spans the entire AI development lifecycle, including architecture,
 </details>
 
 <details>
-<summary><b>06 · Cloud, Backend Engineering & MLOps</b></summary>
+<summary><b>☁️ 06 · Cloud, Backend Engineering & MLOps</b></summary>
 
 <br/>
 
@@ -224,7 +221,7 @@ My experience spans the entire AI development lifecycle, including architecture,
 </details>
 
 <details>
-<summary><b>07 · Software Engineering & Development</b></summary>
+<summary><b>💻 07 · Software Engineering & Development</b></summary>
 
 <br/>
 
@@ -311,8 +308,8 @@ An AI-powered clinical documentation prototype that converts clinical conversati
 Python · LLM APIs · Structured Outputs · Document Intelligence · AI Evaluation
 
 <!--
-Add the exact repository link after confirming
-the project is approved for public sharing.
+Add the exact repository link once approved
+for public sharing.
 -->
 
 </details>
@@ -611,7 +608,6 @@ A collaborative document editing application designed to support real-time multi
 <div align="center">
 
 [![All Projects](https://img.shields.io/badge/Explore_All_Repositories-242039?style=for-the-badge&logo=github&logoColor=white)](https://github.com/missmathpati?tab=repositories)
-
 [![Portfolio](https://img.shields.io/badge/Visit_My_Portfolio-7653BD?style=for-the-badge&logo=vercel&logoColor=white)](https://missmathpati.vercel.app/)
 
 </div>
@@ -830,7 +826,7 @@ I explore these ideas through my writing.
 <br/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=600&size=28&duration=3000&pause=2500&color=9D83DF&center=true&vCenter=true&width=500&lines=Embark.;Empower.;Embrace." alt="Personal motto"/>
+<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=600&size=30&duration=3000&pause=2500&color=9D83DF&center=true&vCenter=true&width=600&height=65&lines=Embark.;Empower.;Embrace." alt="Personal motto"/>
 </a>
 
 <br/>
