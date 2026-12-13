@@ -1,18 +1,29 @@
 
 <div align="center">
 
-<table>
-<tr>
-<td width="72%" align="center" valign="middle">
-<img src="./profile-hero.gif" width="100%" alt="Akanksha Mathpati | AI Engineer & Data Scientist | Embark. Empower. Embrace."/>
-</td>
-<td width="28%" align="center" valign="middle">
-<img src="./akanksha-hello.gif" width="100%" alt="Hi! I'm Akanksha!"/>
-</td>
-</tr>
-</table>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0D14,50:242039,100:0D0D14&height=45&section=header" width="100%" alt="Midnight header"/>
+
+</div>
+
+<img align="right" src="./akanksha-hello.gif" width="200" alt="Hi! I'm Akanksha!"/>
+
+<div align="center">
 
 <br/>
+
+<sub>H E L L O , &nbsp; W O R L D . &nbsp; I ' M</sub>
+
+# Akanksha Mathpati
+
+## AI Engineer & Data Scientist
+
+<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=600&size=30&duration=3000&pause=2000&color=9D83DF&center=true&vCenter=true&width=550&height=65&lines=Embark.+Empower.+Embrace.;Curiosity+meets+code.;Intelligence+meets+impact.;Always+learning.+Always+building." alt="Animated introduction"/>
+
+</div>
+
+<br clear="all"/>
+
+<div align="center">
 
 [![Portfolio](https://img.shields.io/badge/Explore_My_Portfolio-7653BD?style=for-the-badge&logo=vercel&logoColor=white)](https://missmathpati.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-242039?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akanksha-a-mathpati/)
@@ -307,10 +318,7 @@ An AI-powered clinical documentation prototype that converts clinical conversati
 
 Python · LLM APIs · Structured Outputs · Document Intelligence · AI Evaluation
 
-<!--
-Add the exact repository link once approved
-for public sharing.
--->
+<!-- Add the repository link once approved for public sharing. -->
 
 </details>
 
@@ -511,7 +519,7 @@ Best in Show Award, University of Chicago MS Applied Data Science Capstone Showc
 
 <br/>
 
-Machine learning pipelines for identifying anomalous network behavior and distinguishing malicious from benign network traffic.
+Machine learning pipelines for identifying anomalous network behavior and distinguishing malicious from benign traffic.
 
 **Technical focus**
 
@@ -608,6 +616,7 @@ A collaborative document editing application designed to support real-time multi
 <div align="center">
 
 [![All Projects](https://img.shields.io/badge/Explore_All_Repositories-242039?style=for-the-badge&logo=github&logoColor=white)](https://github.com/missmathpati?tab=repositories)
+
 [![Portfolio](https://img.shields.io/badge/Visit_My_Portfolio-7653BD?style=for-the-badge&logo=vercel&logoColor=white)](https://missmathpati.vercel.app/)
 
 </div>
@@ -825,9 +834,7 @@ I explore these ideas through my writing.
 
 <br/>
 
-<a href="https://git.io/typing-svg">
 <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=600&size=30&duration=3000&pause=2500&color=9D83DF&center=true&vCenter=true&width=600&height=65&lines=Embark.;Empower.;Embrace." alt="Personal motto"/>
-</a>
 
 <br/>
 
