@@ -593,7 +593,11 @@ I write about these interests in my publication:
 ### Recently Updated Repositories
 
 <!-- REPOS:START -->
-[Explore my public repositories](https://github.com/missmathpati?tab=repositories)
+- <a href="https://github.com/missmathpati/portfolio-v2"><b>portfolio-v2</b></a> | TypeScript<br/>Explore repository
+- <a href="https://github.com/missmathpati/missmathpati.github.io"><b>missmathpati.github.io</b></a> | HTML<br/>My Portfolio website.
+- <a href="https://github.com/missmathpati/Here-Places-Capstone-Project"><b>Here-Places-Capstone-Project</b></a> | Project<br/>Best in Show — ML System for Map Freshness Detection at Scale (HERE Technologies × UChicago)
+- <a href="https://github.com/missmathpati/LawGPT"><b>LawGPT</b></a> | Jupyter Notebook<br/>Explore repository
+- <a href="https://github.com/missmathpati/MedsXplore"><b>MedsXplore</b></a> | Project<br/>My copyrighted project MedsXplore- Unlock Medicinal Insights.
 <!-- REPOS:END -->
 
 ### Contribution Activity
