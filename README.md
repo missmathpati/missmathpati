@@ -805,7 +805,11 @@ I explore these ideas through my writing.
 ### Latest Articles
 
 <!-- BLOG:START -->
-[Explore my essays on Substack](https://theaesthetenextdoor.substack.com/)
+- <a href="https://theaesthetenextdoor.substack.com/p/were-all-so-busy-and-we-want-you">we&#x27;re all so busy. and we want you to know.</a>
+- <a href="https://theaesthetenextdoor.substack.com/p/unspoken-politeness-you-wont-find">unspoken politeness you won&#x27;t find in an etiquette book</a>
+- <a href="https://theaesthetenextdoor.substack.com/p/the-strange-comfort-of-having-problems">the strange comfort of having problems</a>
+- <a href="https://theaesthetenextdoor.substack.com/p/the-subtle-art-of-giving-a-fck">what the fuck is nonchalant anyway?</a>
+- <a href="https://theaesthetenextdoor.substack.com/p/the-strange-feeling-of-having-nothing">the strange feeling of having nothing to tell anyone</a>
 <!-- BLOG:END -->
 
 ---
