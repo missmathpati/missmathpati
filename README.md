@@ -9,14 +9,14 @@ What comes out is AI that finds the right information, shows its evidence, and h
 
 **[Portfolio](https://missmathpati.vercel.app/)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/akanksha-a-mathpati/)** &nbsp;·&nbsp; **[Email](mailto:akankshamathpati8@gmail.com)** &nbsp;·&nbsp; **[Essays](https://theaesthetenextdoor.substack.com/)**
 
-## Selected work
+## What I've built
 
-<picture>
-  <source media="(max-width: 640px)" srcset="assets/work-mobile.svg">
-  <img src="assets/work.svg" width="100%" alt="Four projects. Phoenix AI, the University of Chicago's AI platform with more than 50,000 users. Nevara, which turns sales calls into coaching reports and raised agreement with experts from 54% to 82%. Map freshness with HERE Technologies, Best in Show at the UChicago capstone. An IEP and 504 plan assistant, in progress at ChiEAC.">
-</picture>
-
-**Open to explore:** [Nevara](https://github.com/missmathpati/AI-Sales-Coaching-Platform), how the coaching system works · [AskADS](https://github.com/missmathpati/MS-ADS-BOT), a university assistant that cites its sources · [Ask-Lumi](https://github.com/missmathpati/Ask-Lumi), shopping by photo · [LawGPT](https://github.com/missmathpati/LawGPT), Indian law in plain language · [MedsXplore](https://github.com/missmathpati/MedsXplore), medicine labels explained · [Stack Overflow NLP](https://github.com/missmathpati/Stackoverflow-NLP-Analysis), 30 GB of posts · [Quill Nest](https://quill-nest-editor.netlify.app/), writing together live
+| Project | What it is | Under the hood |
+|:--|:--|:--|
+| **Phoenix AI** | UChicago's conversational AI system, 50,000+ users | `RAG` `Azure OpenAI` `FastAPI` |
+| [**Nevara**](https://github.com/missmathpati/AI-Sales-Coaching-Platform) | AI sales coaching platform, built at a startup | `LLM evals` `FastAPI` `AWS Lambda` |
+| **Map freshness** | Built with HERE Technologies, Best in Show | `Geospatial ML` `Change detection` |
+| **IEP & 504 assistant** | AI agents that review student support plans, in progress | `LangGraph` `Multi-agent` `RAG` |
 
 ## How I work
 
@@ -25,11 +25,26 @@ What comes out is AI that finds the right information, shows its evidence, and h
   <img src="assets/tools.svg" width="100%" alt="The tools I use, in order. Explore: Python, SQL, R, PySpark, BigQuery, Tableau. Model: PyTorch, TensorFlow, scikit-learn, XGBoost, NLP. Build: LangGraph, LangChain, Azure OpenAI, Vertex AI, RAG, agents. Evaluate: MLflow, RAGAS, LLM as judge, expert review, error analysis. Ship: FastAPI, Docker, AWS, Azure, GCP, GitHub Actions.">
 </picture>
 
+## Open to explore
+
+<table>
+<tr>
+<td width="33%"><a href="https://github.com/missmathpati/MS-ADS-BOT"><code>/askads</code></a><br>RAG system for UChicago's ADS program</td>
+<td width="33%"><a href="https://github.com/missmathpati/Ask-Lumi"><code>/ask-lumi</code></a><br>Multimodal AI system</td>
+<td width="33%"><a href="https://github.com/missmathpati/LawGPT"><code>/lawgpt</code></a><br>RAG system for Indian laws</td>
+</tr>
+<tr>
+<td width="33%"><a href="https://github.com/missmathpati/MedsXplore"><code>/medsxplore</code></a><br>Medicine label reader, copyrighted by Government of India</td>
+<td width="33%"><a href="https://github.com/missmathpati/Stackoverflow-NLP-Analysis"><code>/stackoverflow-nlp</code></a><br>30 GB of posts analyzed with BigQuery</td>
+<td width="33%"><a href="https://quill-nest-editor.netlify.app/"><code>/quill-nest</code></a><br>Real-time collaborative document editor</td>
+</tr>
+</table>
+
 ## Recognition
 
 <picture>
   <source media="(max-width: 640px)" srcset="assets/achievements-mobile.svg">
-  <img src="assets/achievements.svg" width="100%" alt="Best in Show, chosen over every UChicago data science capstone team. Gold Medalist, rank 1 of 120 in computer engineering. Founder and Chairperson of the first ACM Women chapter at my university. Top 1000 Speaker, picked from thousands across India, Super Speaker Season 2. Published in IEEE on detecting cyberbullying with machine learning. Copyright holder for MedsXplore, registered with the Government of India.">
+  <img src="assets/achievements.svg" width="100%" alt="Best in Show, UChicago Capstone Showcase. Gold Medalist, rank 1 of 120, B.Tech Computer Engineering. Founder and Chairperson, RAIT ACM Women Chapter. Top 1000 Speaker, Super Speaker Season 2. Published in IEEE, detecting cyberbullying with machine learning. Copyright holder, MedsXplore, copyrighted by Government of India.">
 </picture>
 
 ## Beyond the work
